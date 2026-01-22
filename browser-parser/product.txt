@@ -1,0 +1,4 @@
+price=129.99
+priceOld=179
+rating=4.8
+reviewCount=1158

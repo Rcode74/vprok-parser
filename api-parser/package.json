@@ -1,0 +1,10 @@
+{
+  "name": "api-parser",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "puppeteer": "^22.0.0"
+  },
+  "author": "Rcode"
+}
